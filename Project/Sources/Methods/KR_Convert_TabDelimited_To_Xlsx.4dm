@@ -1,4 +1,4 @@
-//%attributes = {}
+//%attributes = {"lang":"en"}
 #DECLARE($tabDelimitedText_t : Text; $pathToSaveXlsx_t : Text; $options_ob : Object) : Object
 
 If (False)

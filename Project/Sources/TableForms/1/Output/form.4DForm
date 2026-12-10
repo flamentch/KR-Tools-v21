@@ -1,0 +1,236 @@
+{
+	"destination": "listScreen",
+	"markerHeader": 24,
+	"markerBody": 48,
+	"markerBreak": 48,
+	"markerFooter": 48,
+	"events": [
+		"onLoad",
+		"onClick",
+		"onDoubleClick",
+		"onDisplayDetail",
+		"onHeader"
+	],
+	"pages": [
+		null,
+		{
+			"objects": {
+				"First_Name_Header": {
+					"type": "text",
+					"top": 3,
+					"left": 4,
+					"width": 102,
+					"height": 17,
+					"fontWeight": "bold",
+					"text": "First name"
+				},
+				"First_Name": {
+					"type": "input",
+					"top": 27,
+					"left": 4,
+					"width": 102,
+					"height": 17,
+					"dataSource": "[Employees:1]First_Name:2",
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none",
+					"dragging": "none",
+					"dropping": "none",
+					"events": [
+						"onLoad",
+						"onValidate",
+						"onClick",
+						"onDisplayDetail",
+						"onDataChange"
+					]
+				},
+				"Last_Name_Header": {
+					"type": "text",
+					"top": 3,
+					"left": 114,
+					"width": 102,
+					"height": 17,
+					"fontWeight": "bold",
+					"text": "Last name"
+				},
+				"Last_Name": {
+					"type": "input",
+					"top": 27,
+					"left": 114,
+					"width": 102,
+					"height": 17,
+					"dataSource": "[Employees:1]Last_Name:3",
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none",
+					"dragging": "none",
+					"dropping": "none",
+					"events": [
+						"onLoad",
+						"onValidate",
+						"onClick",
+						"onDisplayDetail",
+						"onDataChange"
+					]
+				},
+				"Email_Header": {
+					"type": "text",
+					"top": 3,
+					"left": 224,
+					"width": 192,
+					"height": 17,
+					"fontWeight": "bold",
+					"text": "Email"
+				},
+				"Email": {
+					"type": "input",
+					"top": 27,
+					"left": 224,
+					"width": 192,
+					"height": 17,
+					"dataSource": "[Employees:1]Email:4",
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none",
+					"dragging": "none",
+					"dropping": "none",
+					"events": [
+						"onLoad",
+						"onValidate",
+						"onClick",
+						"onDisplayDetail",
+						"onDataChange"
+					]
+				},
+				"Phone_Mobile_Header": {
+					"type": "text",
+					"top": 3,
+					"left": 424,
+					"width": 102,
+					"height": 17,
+					"fontWeight": "bold",
+					"text": "Mobile phone"
+				},
+				"Phone_Mobile": {
+					"type": "input",
+					"top": 27,
+					"left": 424,
+					"width": 102,
+					"height": 17,
+					"dataSource": "[Employees:1]Phone_Mobile:5",
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none",
+					"dragging": "none",
+					"dropping": "none",
+					"events": [
+						"onLoad",
+						"onValidate",
+						"onClick",
+						"onDisplayDetail",
+						"onDataChange"
+					]
+				},
+				"Date_Of_Birth_Header": {
+					"type": "text",
+					"top": 3,
+					"left": 534,
+					"width": 92,
+					"height": 17,
+					"fontWeight": "bold",
+					"text": "Date of birth"
+				},
+				"Date_Of_Birth": {
+					"type": "input",
+					"top": 27,
+					"left": 534,
+					"width": 92,
+					"height": 17,
+					"dataSource": "[Employees:1]Date_Of_Birth:6",
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none",
+					"dragging": "none",
+					"dropping": "none",
+					"events": [
+						"onLoad",
+						"onValidate",
+						"onClick",
+						"onDisplayDetail",
+						"onDataChange"
+					],
+					"dataSourceTypeHint": "date"
+				},
+				"City_Header": {
+					"type": "text",
+					"top": 3,
+					"left": 634,
+					"width": 102,
+					"height": 17,
+					"fontWeight": "bold",
+					"text": "City"
+				},
+				"City": {
+					"type": "input",
+					"top": 27,
+					"left": 634,
+					"width": 102,
+					"height": 17,
+					"dataSource": "[Employees:1]City:7",
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none",
+					"dragging": "none",
+					"dropping": "none",
+					"events": [
+						"onLoad",
+						"onValidate",
+						"onClick",
+						"onDisplayDetail",
+						"onDataChange"
+					]
+				},
+				"Country_Header": {
+					"type": "text",
+					"top": 3,
+					"left": 744,
+					"width": 102,
+					"height": 17,
+					"fontWeight": "bold",
+					"text": "Country"
+				},
+				"Country": {
+					"type": "input",
+					"top": 27,
+					"left": 744,
+					"width": 102,
+					"height": 17,
+					"dataSource": "[Employees:1]Country:8",
+					"fill": "transparent",
+					"borderStyle": "none",
+					"enterable": false,
+					"contextMenu": "none",
+					"dragging": "none",
+					"dropping": "none",
+					"events": [
+						"onLoad",
+						"onValidate",
+						"onClick",
+						"onDisplayDetail",
+						"onDataChange"
+					]
+				}
+			}
+		}
+	],
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	}
+}

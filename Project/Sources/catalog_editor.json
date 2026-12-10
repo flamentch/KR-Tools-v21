@@ -1,3 +1,19 @@
 {
-	"tables": {}
+	"tables": {
+		"Employees": {
+			"color": {
+				"red": 255,
+				"green": 255,
+				"blue": 255,
+				"alpha": 0
+			},
+			"coordinates": {
+				"left": 0,
+				"top": 0,
+				"width": 209.1484375,
+				"height": 311.59765625
+			},
+			"displayable_fields_count": 12
+		}
+	}
 }
