@@ -21,19 +21,38 @@ Local variables and parameters get a type suffix:
 | Picture    | `_px`  | `$logo_px`   |
 | Pointer    | `_pt`  | `$target_pt` |
 
+<br>
+Additional 4D variables:
+
+| Type                 | Suffix | Example              |
+| -------------------- | ------ | -------------------- |
+| `4D.Folder`          | `_fl`  | `$folderSelected_fl` |
+| `4D.File`            | `_fi`  | `$krStructure_fi`    |
+| `4D.Session`         | `_se`  | `$session_se`        |
+| `4D.FileHandle`      | `_fh`  | `$handle_fh`         |
+| `4D.SMTPTransporter` | `_st`  | `$transporter_st`    |
+| `4D.HTTPRequest`     | `_hr`  | `$request_hr`        |
+| `4D.Function`        | `_fo`  | `$escapeXml_fo`      |
+
+<br>
+ORDA variables:
+
+| Type             | Class                 | Suffix | Example            |
+| ---------------- | --------------------- | ------ | ------------------ |
+| Entity selection | `cs.<Table>Selection` | `_es`  | `$lineItemsVid_es` |
+| Entity           | `cs.<Table>Entity`    | `_en`  | `$films_en`        |
+<br>
+
+
+Notes:
+- Variable names are camelCase, followed by the type suffix: `$firstSheetName_t`, `$numberOfTopLinesToFreeze_l`, not `$first_sheet_name_t`. The only underscore is the one before the suffix.
 - Applies to `#DECLARE` parameters too (`#DECLARE($ref_t : Text) : Variant`).
 - Loop counters in new code: `$counter_l` for the top level, then `$counter2_l`, `$counter3_l` for each nested level.
 - Existing loops that use plain `$i`, `$j`, `$k`, `$l` stay as they are; don't rename them unless asked.
-- ORDA variables:
-  - Entity selection (`cs.<Table>Selection`): `_es`. Entity (`cs.<Table>Entity`): `_en`.
+- ORDA variables (see the ORDA table above):
   - Name = table name in camelCase, underscores dropped, for both `_es` and `_en` (an entity keeps the table name, not a singular): `cs.Line_Items_VidSelection` gives `$lineItemsVid_es`, `cs.FilmsEntity` gives `$films_en`.
-  - A qualifier goes before the suffix: `$theatersTemp_es`, `$webOrdersBis_en`, `$filmDistributionsNotDropped_es`.
+  - A qualifier goes before the suffix: `$theaters_es`, `$webOrders_en`, `$filmDistributionsNotDropped_es`.
   - Several variables of the same type can share one `var` line: `var $rights_es; $rightsNotDropped_es : cs.RightsSelection`.
-- File system objects: `4D.Folder` gives `_fl` (`$folderSelected_fl`), `4D.File` gives `_fi` (`$krStructure_fi`).
-- Session: `4D.Session` gives `_se` (`$session_se`).
-- File handle: `4D.FileHandle` gives `_fh` (`$handle_fh`).
-- SMTP transporter: `4D.SMTPTransporter` gives `_st` (`$transporter_st`).
-- HTTP request: `4D.HTTPRequest` gives `_hr` (`$request_hr`).
 - Own classes (`cs.<YourClass>`, for example `cs.KR_AIConfig`): no suffix rule, decide per class and ask before inventing one.
 - Other `4D.*` classes and any other type not listed above: no rule given yet, ask before inventing a suffix.
 
@@ -41,7 +60,7 @@ Local variables and parameters get a type suffix:
 
 - Use `#DECLARE` for parameters and return type, and `var` declarations at the top of the method.
 - Keep the `If (False)` block with the method name and a signature comment.
-- Method names always use underscores instead of spaces (`KR_O_PAGE_SETUP`, not `KR_O_PAGE SETUP`).
+- Method names always use underscores instead of spaces (`KR_OPEN_WINDOW`, not `KR_OPEN WINDOW`).
 - Keep the `//%attributes = {}` first line.
 - Comments in English.
 - Object literals written over several lines: one property per line, and the closing `}` (with whatever follows it, such as `)`) on its own line. The last property ends with `\` and no `;`.
@@ -71,7 +90,7 @@ Write new methods in this order:
 
 If (False)
 	KR_Method_Name  // ($table_pt : Pointer; $form_t : Text)
-End if 
+End if
 
 // What the method does.
 
@@ -86,7 +105,6 @@ Size of a new form (`.4DForm`):
 - `width` = right edge of the right-most button + 20 px. `height` = bottom edge of the bottom-most button + 20 px. Compute the right edge as `left + width` and the bottom edge as `top + height` of those buttons.
 - Set `windowMinWidth` and `windowMinHeight` to the same values.
 - Buttons at the bottom right get `"sizingX": "move"` and `"sizingY": "move"`.
-- Example: `Project/Sources/Forms/Workday_Export` (button `Shell_OKButton_i`).
 
 ## Working rules
 
