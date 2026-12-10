@@ -9,9 +9,13 @@ Last updated: 2026-12-10
 
 ### Content
 
-- Methods ( so far only one method. More to be added ):
+- Methods ( more to be added ):
 
   - [KR_Convert_TabDelimited_To_Xlsx](Project/Sources/Methods/KR_Convert_TabDelimited_To_Xlsx.4dm): converts tab delimited text into an .xlsx file. Options control the sheet name, header formatting, cell borders, frozen rows and columns, and whether to replace an existing file or show alerts. Returns an object with `success` and `errorMessage`.
+
+  - [KR_Methods_SetCode](Project/Sources/Methods/KR_Methods_SetCode.4dm): rewrites the code of every method with `METHOD SET CODE`, so the .4dm files are saved according to the project's tokenization setting, and restores the date and time of each file.
+
+  - [KR_PAGE_SETUP](Project/Sources/Methods/KR_PAGE_SETUP.4dm): applies the page settings (paper, orientation, scale) stored in a project form or table form. Replaces the removed `_O_PAGE SETUP` command.
 
 ### Note
 
