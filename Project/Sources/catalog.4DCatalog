@@ -12,6 +12,7 @@
 		<field name="City" uuid="90680BCAA6494233B3D5A02CE9CD2B07" type="10" limiting_length="255" never_null="true" id="7"/>
 		<field name="Country" uuid="C220C4457FD04E9FB675DE7AB54532A2" type="10" limiting_length="255" never_null="true" id="8"/>
 		<primary_key field_name="ID" field_uuid="DCD7BC2A1CAA4D06AEF87682B1317DB5"/>
+		<table_extra input_form="Input" output_form="Output"/>
 	</table>
 	<index kind="regular" unique_keys="true" uuid="10A8D76458B54694B4C9B53684F54A0B" type="7">
 		<field_ref uuid="DCD7BC2A1CAA4D06AEF87682B1317DB5" name="ID">
