@@ -241,7 +241,12 @@ If 4D is already open, you will probably need to close the project and reopen it
 
 The VS Code extension installed in section 1 is enough for daily work. You need a Claude account with a Pro, Max, Team, Enterprise or Console plan: the free plan does not include Claude Code.
 
-Open Claude Code in VS Code and sign in.
+### Start Claude with your project
+
+1. Open your project (the workspace file) in VS Code.
+2. Open **Extensions** in the left bar and click the **Claude Code** icon in the list.
+3. You may need to allow Claude to work in this folder: if you see an **Enable (Workspace)** button, click it.
+4. Open Claude Code and sign in.
 
 Optionally also install the terminal version:
 
