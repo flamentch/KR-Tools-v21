@@ -33,3 +33,6 @@ Settings/
 
 # Symlinks to .conventions (created by .conventions/install.sh, local only)
 .github/
+
+# Secrets
+/.env
