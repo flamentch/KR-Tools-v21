@@ -1,5 +1,7 @@
 # Setting up a 4D project with VS Code and Claude Code
 
+*Created: 14 December 2026*
+
 This guide takes a 4D developer from nothing to a working setup: VS Code, Claude Code, 4D, the 4D skills, project conventions, Git and GitHub.
 
 You can follow it yourself, or give it to Claude and let it do most of the work.
