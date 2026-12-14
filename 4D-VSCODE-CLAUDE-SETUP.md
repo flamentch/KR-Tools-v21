@@ -28,7 +28,7 @@ At the end, your **4D project folder is opened in VS Code** and Claude Code can 
 First do sections 1 and 2 yourself (Claude is not available before that). Then put this file in your project folder and type in Claude Code:
 
 ```text
-Read 4d-vscode-claude-setup-guide.md. It is the instruction to set up this folder
+Read 4D-VSCODE-CLAUDE-SETUP.md. It is the instruction to set up this folder
 as a 4D project that we maintain in VS Code. Follow it with me from section 3.
 Do one section at a time, show me what you will change, and wait for my OK
 before installing software, committing, or creating anything on GitHub.
