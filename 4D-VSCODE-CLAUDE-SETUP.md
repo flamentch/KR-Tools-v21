@@ -1037,4 +1037,4 @@ Created and maintained by Christophe Flament, a long-time 4D developer and compu
 
 This document is free to use, free of charge, and is released as-is. The authors make no representation or guarantee about the accuracy, completeness or reliability of the results produced by following it, and accept no responsibility for them. You use it at your own risk, and you are responsible for testing and verifying the results before relying on them.
 
-It was written with the help of AI, and AI can make mistakes: check every command, setting and link against the official documentation, and keep a backup of your project before you change anything.
+It was written with the help of AI, and AI can make mistakes: keep a backup of your project before you change anything.
