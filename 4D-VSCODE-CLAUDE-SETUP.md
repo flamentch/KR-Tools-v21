@@ -1033,6 +1033,6 @@ The unversioned pages (`/docs/...` without `21`) may describe a newer release th
 
 ## 14. About this guide
 
-Created and maintained by Christophe Flament, a long-time 4D developer and computer consultant at Ponga Consulting, Inc in New York. Email: <christophe.flament@pongaconsulting.com>
+Created and maintained by Christophe Flament, a long-time 4D developer and computer consultant at [Ponga Consulting, Inc](https://pongaconsulting.com) in New York. Email: <christophe.flament@pongaconsulting.com>
 
 This document is free to use, free of charge, and is released as-is. The authors make no representation or guarantee about the accuracy, completeness or reliability of the results produced by following it, and accept no responsibility for them. You use it at your own risk, and you are responsible for testing and verifying the results before relying on them. It was written with the help of AI, and AI can make mistakes: check every command, setting and link against the official documentation, and keep a backup of your project before you change anything.
