@@ -9,3 +9,7 @@ Variable naming, code style, working rules and 4D documentation links are in `CO
 @CONVENTIONS.md
 
 Target: 4D v21. Use the `/docs/21/` documentation pages.
+
+## Documentation synchronization
+
+After changing `4D-VSCODE-CLAUDE-SETUP.md`, copy the updated file to `/Users/christophe/4D/aaa - Kino/Kino v21/Documentation/Kino/Agents/4d-vscode-claude-setup-guide.md`.
